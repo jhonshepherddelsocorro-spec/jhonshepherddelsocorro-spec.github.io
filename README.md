@@ -20,7 +20,7 @@ My personal portfolio for the Mata Technologies **Web Development Intern Skills 
 
 ### Bonus
 - **Dark mode toggle** that **saves your choice** in `localStorage`. Before you pick, it follows your device's setting, and a small script in `<head>` applies the theme before the page paints, so there's no flash of the wrong theme.
-- **GitHub repos fetched live** from the GitHub REST API (`/users/:user` and `/users/:user/repos`). It shows loading skeletons, then the profile and repository cards. Results are cached for 10 minutes in `sessionStorage` to stay under the API's 60 requests per hour limit, and it shows a friendly message if the API can't be reached.
+- **GitHub repos fetched live** from the GitHub REST API (`/users/:user` and `/users/:user/repos`). It shows loading skeletons, then the profile and repository cards. Results are cached for 10 minutes in `localStorage` to stay under the API's 60 requests per hour limit. If GitHub can't be reached, the last saved copy is shown, or a friendly message if there's none.
 - **Animations:** fade-ins on scroll (IntersectionObserver), a staggered intro, hover effects on cards and buttons, and a scrolling skills ticker. All of them switch off for visitors who set "reduce motion" in their device settings.
 - **Deployed online** with GitHub Pages.
 

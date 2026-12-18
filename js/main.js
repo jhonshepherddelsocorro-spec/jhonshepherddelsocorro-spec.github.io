@@ -306,7 +306,9 @@
     return node;
   }
   function timeAgo(iso) {
-    var diff = (new Date(iso).getTime() - Date.now()) / 1000;
+    // never "in 5 minutes": a visitor's clock can run a little behind GitHub's
+    var diff = Math.min(0, (new Date(iso).getTime() - Date.now()) / 1000);
+    if (diff > -60) return 'just now';
     var units = [['year', 31536000], ['month', 2592000], ['week', 604800], ['day', 86400], ['hour', 3600], ['minute', 60]];
     var rtf = window.Intl && Intl.RelativeTimeFormat ? new Intl.RelativeTimeFormat('en', { numeric: 'auto' }) : null;
     for (var i = 0; i < units.length; i++) {
@@ -400,14 +402,19 @@
     if (ghNote) ghNote.textContent = '';
   }
 
+  function showCached(cached, note) {
+    renderProfile(cached.profile);
+    renderRepos(cached.repos);
+    if (ghNote) ghNote.textContent = note + ' ' + timeAgo(new Date(cached.at).toISOString());
+  }
+
   function loadGithub() {
     if (!repoGrid || !ghUser) return;
     var cached = null;
-    try { cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) || 'null'); } catch (e) {}
-    if (cached && cached.user === ghUser && Date.now() - cached.at < CACHE_MS) {
-      renderProfile(cached.profile);
-      renderRepos(cached.repos);
-      if (ghNote) ghNote.textContent = 'Live from the GitHub API · fetched ' + timeAgo(new Date(cached.at).toISOString());
+    try { cached = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); } catch (e) {}
+    if (cached && cached.user !== ghUser) cached = null;
+    if (cached && Date.now() - cached.at < CACHE_MS) {
+      showCached(cached, 'Live from the GitHub API · fetched');
       return;
     }
     var base = 'https://api.github.com/users/' + encodeURIComponent(ghUser);
@@ -423,8 +430,10 @@
       renderProfile(data[0]);
       renderRepos(data[1]);
       if (ghNote) ghNote.textContent = 'Live from the GitHub API · just now';
-      try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ user: ghUser, at: Date.now(), profile: data[0], repos: data[1] })); } catch (e) {}
+      try { localStorage.setItem(CACHE_KEY, JSON.stringify({ user: ghUser, at: Date.now(), profile: data[0], repos: data[1] })); } catch (e) {}
     }).catch(function (err) {
+      // GitHub unreachable or over its limit: an older copy is better than nothing
+      if (cached) { showCached(cached, 'Saved copy from the GitHub API · fetched'); return; }
       showGithubError(err && err.message === 'rate'
         ? 'GitHub’s hourly limit for this network was reached, so the list can’t load right now.'
         : 'The repositories couldn’t be loaded right now.');
