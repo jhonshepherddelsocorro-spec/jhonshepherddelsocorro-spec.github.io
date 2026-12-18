@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jhon Shepherd Del Socorro · Web Developer</title>
+<meta name="description" content="Portfolio of Jhon Shepherd Del Socorro, an Information Systems student and web developer from the Philippines who builds websites and the business systems behind them.">
+<meta name="author" content="Jhon Shepherd Del Socorro">
+<meta name="theme-color" content="#f5f2ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jhon Shepherd Del Socorro · Web Developer">
+<meta property="og:description" content="I build websites and the systems behind them. Featured: a live booking and management system for a pickleball court.">
+<meta property="og:url" content="https://jhonshepherddelsocorro-spec.github.io/">
+<meta property="og:image" content="https://jhonshepherddelsocorro-spec.github.io/assets/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://jhonshepherddelsocorro-spec.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>
+  // Runs before the page paints: picks the saved theme (or the system's) so there is no flash.
+  (function () {
+    var root = document.documentElement;
+    root.classList.remove('no-js');
+    try {
+      var saved = localStorage.getItem('theme');
+      root.dataset.theme = (saved === 'light' || saved === 'dark') ? saved
+        : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) {}
+  })();
+</script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ===== Navigation ===== -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Jhon Shepherd, back to the top"><span class="mark" aria-hidden="true">JS</span>Shepherd.</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#github">GitHub</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="btn" href="#contact">Let’s talk</a>
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="open-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
+    <a href="#projects">Projects</a>
+    <a href="#github">GitHub</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ===== 1. Home ===== -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="intro-anim">
+      <span class="status" style="--i:0"><i aria-hidden="true"></i> Open to internships, freelance &amp; entry-level roles</span>
+      <h1 style="--i:1">I build websites and the <em>systems</em> behind them.</h1>
+      <p class="intro" style="--i:2">Hi, I’m <strong>Jhon Shepherd Del Socorro</strong>, a fourth-year Information Systems student from the Philippines. For my capstone, I built a booking and management system for a pickleball court, and it’s live now.</p>
+      <div class="hero-actions" style="--i:3">
+        <a class="btn accent" href="#projects">See my projects
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+      <div class="facts" style="--i:4">
+        <div><b>1</b><span>live venue-management system</span></div>
+        <div><b>8</b><span>side projects, including an Android game</span></div>
+        <div><b>8</b><span>certificates in AI, security, privacy &amp; data</span></div>
+      </div>
+    </div>
+    <div class="portrait intro-pop">
+      <span class="sticker" aria-hidden="true">&lt;shepherd /&gt;</span>
+      <figure><img src="assets/img/profile.webp" width="840" height="1120" alt="Portrait of Jhon Shepherd Del Socorro in a suit and tie" fetchpriority="high"></figure>
+      <div class="tag"><b>Jhon Shepherd</b><span>Developer · Philippines</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>Tailwind CSS</span><span>Responsive design</span><span>Booking systems</span><span>Point of sale</span><span>Dashboards</span><span>Godot</span>
+    <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>Tailwind CSS</span><span>Responsive design</span><span>Booking systems</span><span>Point of sale</span><span>Dashboards</span><span>Godot</span>
+  </div>
+</div>
+
+<!-- ===== 2. Projects ===== -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="label accent">01 — Featured project</p><h2>Real business.<br>Real workflows.</h2></div>
+      <p class="lede">My capstone: a public website for players, and a full management system for the people running the court.</p>
+    </div>
+
+    <!-- Featured: Hideout -->
+    <article class="case reveal" aria-labelledby="hideout-title">
+      <div class="case-top">
+        <div>
+          <p class="label">Capstone project · Full-stack · Live</p>
+          <h3 id="hideout-title">Hideout Pickleball Court</h3>
+          <p>Bookings are only one part of running a court. Someone also has to collect payments, run open play, track rental paddles, sell at the counter and close the day’s sales. I brought all of that into one shared application that the venue uses every day.</p>
+          <ul class="tech" aria-label="Technologies used">
+            <li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Tailwind CSS</li><li>Chart.js</li><li>PHPMailer</li><li>GCash (PayMongo · Xendit)</li>
+          </ul>
+        </div>
+        <div class="meta">
+          <div><span class="label">My role</span><b>Design + full-stack development</b></div>
+          <div><span class="label">Users</span><b>Customers · Staff · Admins</b></div>
+          <div><span class="label">Status</span><b>Live, in daily use by the venue</b></div>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Hideout screens">
+        <button class="tab" role="tab" id="tab-0" aria-selected="true" aria-controls="hideout-panel" data-shot="0">Public website</button>
+        <button class="tab" role="tab" id="tab-1" aria-selected="false" aria-controls="hideout-panel" tabindex="-1" data-shot="1">Bookings</button>
+        <button class="tab" role="tab" id="tab-2" aria-selected="false" aria-controls="hideout-panel" tabindex="-1" data-shot="2">Point of sale</button>
+        <button class="tab" role="tab" id="tab-3" aria-selected="false" aria-controls="hideout-panel" tabindex="-1" data-shot="3">Inventory</button>
+        <button class="tab" role="tab" id="tab-4" aria-selected="false" aria-controls="hideout-panel" tabindex="-1" data-shot="4">Admin dashboard</button>
+      </div>
+      <div class="stage" id="hideout-panel" role="tabpanel" aria-labelledby="tab-0">
+        <div class="browser">
+          <div class="browser-bar"><span aria-hidden="true"><i></i><i></i><i></i></span><span id="shot-url">hideoutpickleballcourt.online</span></div>
+          <button type="button" id="shot-open" aria-label="Enlarge screenshot"><img id="shot-img" src="assets/img/hideout-desktop.webp" width="1440" height="1000" alt="Hideout Pickleball Court: public homepage"></button>
+        </div>
+        <div class="stage-caption">
+          <h4 id="shot-title">The front door</h4>
+          <p id="shot-text">A welcoming homepage with a quick-book panel, so players can check availability without hunting through menus.</p>
+        </div>
+      </div>
+
+      <div class="case-bottom">
+        <div><span class="label">The problem</span><h4>Connected tasks, scattered tools</h4><p>A change at the desk affects a customer’s booking and the end-of-day report. These jobs needed to share one set of records.</p></div>
+        <div><span class="label">Key decisions</span><h4>Roles, states and history</h4><p>Role-based access, booking and payment status kept separate, transaction-backed operations, and activity logs staff can follow.</p></div>
+        <div><span class="label">What I learned</span><h4>Good UI needs solid logic</h4><p>Booking conflicts, uncertain payment responses and changing stock all need careful validation and clear feedback.</p></div>
+        <div class="mobile-cell">
+          <img src="assets/img/hideout-mobile.webp" width="390" height="844" alt="Hideout homepage on a phone screen" loading="lazy">
+          <p class="muted" style="font-size:14px">Responsive from desktop down to a phone screen.</p>
+        </div>
+      </div>
+    </article>
+    <div class="case-links reveal">
+      <a class="btn" href="https://hideoutpickleballcourt.online/" target="_blank" rel="noopener noreferrer">Visit the live site ↗</a>
+      <p class="muted" style="align-self:center;font-size:14px">Admin screenshots use synthetic sample data, no customer records. The source code is private because the system is in use by a real business.</p>
+    </div>
+
+    <!-- Project 2: Crown & Cartograph -->
+    <article class="crown reveal" aria-labelledby="crown-title">
+      <div class="crown-copy">
+        <p class="label">Off the clock · Android game</p>
+        <h3 id="crown-title">Crown &amp; Cartograph</h3>
+        <p>A medieval strategy game I built for fun, to explore what happens when world-building, resources and player decisions all connect. It uses the same skill as business systems: making a lot of moving parts easy to understand.</p>
+        <ul class="features">
+          <li>Build settlements with local resources and construction queues</li>
+          <li>Organize squads into armies, send out scouts and engineers</li>
+          <li>Set worker priorities for food, industry and research</li>
+          <li>Pause, change speed and save your campaign</li>
+        </ul>
+        <ul class="tech" aria-label="Technologies used"><li>Godot</li><li>GDScript</li><li>Android</li></ul>
+        <div class="hero-actions" style="margin-top:28px">
+          <a class="btn" href="https://drive.google.com/file/d/1YqJE9ViF1eiViP2sqg5QRNm1H7BMe2ME/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download the APK ↗</a>
+          <button class="btn ghost" type="button" data-zoom="assets/img/crown-build.webp" data-title="Crown &amp; Cartograph" data-caption="Build screen: settlement options, resources and the construction queue.">See gameplay</button>
+        </div>
+      </div>
+      <div class="crown-shots">
+        <button type="button" data-zoom="assets/img/crown-build.webp" data-title="Build screen" data-caption="Settlement options, resources and the construction queue."><img src="assets/img/crown-build.webp" width="960" height="540" alt="Crown &amp; Cartograph build screen" loading="lazy"></button>
+        <div class="row">
+          <button type="button" data-zoom="assets/img/crown-armies.webp" data-title="Armies panel" data-caption="Squads, scouts and engineers."><img src="assets/img/crown-armies.webp" width="960" height="540" alt="Crown &amp; Cartograph armies panel" loading="lazy"></button>
+          <button type="button" data-zoom="assets/img/crown-manage.webp" data-title="Manage panel" data-caption="Worker priorities and the governor."><img src="assets/img/crown-manage.webp" width="960" height="540" alt="Crown &amp; Cartograph manage panel" loading="lazy"></button>
+        </div>
+      </div>
+    </article>
+
+    <!-- More projects -->
+    <div class="sec-head more-head reveal">
+      <div><p class="label accent">02 — More projects</p><h2>Side projects<br>&amp; studies.</h2></div>
+      <div class="filters" role="group" aria-label="Filter projects" data-filter-group="projects">
+        <button class="filter" type="button" aria-pressed="true" data-filter="all">All</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="tool">Working tools</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="concept">UI concepts</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="fun">Just for fun</button>
+      </div>
+    </div>
+
+    <div class="grid" id="project-grid">
+      <a class="card reveal" data-cat="fun" href="idea-lab.html">
+        <div class="thumb"><div class="idea-thumb" aria-hidden="true"><div class="wheels"><span><b>?</b></span><span><b>!</b></span><span><b>✳</b></span></div></div></div>
+        <div class="body"><span class="pill">Just for fun · Playable</span><h3>Idea lab</h3><p>Spin three wheels (an audience, a problem and a twist) and get a project brief you can actually start. Try it right here.</p><div class="foot"><span>JavaScript · SVG</span><span class="go">Spin →</span></div></div>
+      </a>
+      <article class="card reveal" data-cat="tool">
+        <div class="thumb"><img src="assets/img/sprintboard-preview.webp" width="1240" height="998" alt="" loading="lazy"></div>
+        <div class="body"><span class="pill">Working tool</span><h3><button class="stretch" type="button" data-zoom="assets/img/sprintboard-preview.webp" data-title="Sprintboard" data-caption="A task board with drag-and-drop columns, priorities, due dates and search.">Sprintboard</button></h3><p>A task board with drag-and-drop columns, priorities, due dates and search.</p><div class="foot"><span>JavaScript · Local storage</span><span class="go" aria-hidden="true">View →</span></div></div>
+      </article>
+      <article class="card reveal" data-cat="tool">
+        <div class="thumb"><img src="assets/img/pocket-ledger-preview.webp" width="1240" height="1152" alt="" loading="lazy"></div>
+        <div class="body"><span class="pill">Working tool</span><h3><button class="stretch" type="button" data-zoom="assets/img/pocket-ledger-preview.webp" data-title="Pocket ledger" data-caption="A spending journal with monthly budgets, category breakdowns and CSV export, using exact cent-based maths.">Pocket ledger</button></h3><p>A spending journal with monthly budgets, category breakdowns and CSV export, using exact cent-based maths.</p><div class="foot"><span>JavaScript · CSV</span><span class="go" aria-hidden="true">View →</span></div></div>
+      </article>
+      <article class="card reveal" data-cat="tool">
+        <div class="thumb"><img src="assets/img/focus-orbit-preview.webp" width="1240" height="888" alt="" loading="lazy"></div>
+        <div class="body"><span class="pill">Working tool</span><h3><button class="stretch" type="button" data-zoom="assets/img/focus-orbit-preview.webp" data-title="Focus orbit" data-caption="A calm focus timer that keeps running correctly even after the page reloads.">Focus orbit</button></h3><p>A calm focus timer that keeps running correctly even after the page reloads.</p><div class="foot"><span>JavaScript · Timers</span><span class="go" aria-hidden="true">View →</span></div></div>
+      </article>
+      <article class="card reveal" data-cat="concept">
+        <div class="thumb"><img src="assets/img/queue-studio-preview.webp" width="1360" height="963" alt="" loading="lazy"></div>
+        <div class="body"><span class="pill">UI concept</span><h3><button class="stretch" type="button" data-zoom="assets/img/queue-studio-preview.webp" data-title="Queue studio" data-caption="A service-desk schedule that keeps today’s appointments, requests and availability in one view.">Queue studio</button></h3><p>A service-desk schedule that keeps today’s appointments, requests and availability in one view.</p><div class="foot"><span>HTML · CSS</span><span class="go" aria-hidden="true">View →</span></div></div>
+      </article>
+      <article class="card reveal" data-cat="concept">
+        <div class="thumb"><img src="assets/img/atlas-notes-preview.webp" width="1360" height="984" alt="" loading="lazy"></div>
+        <div class="body"><span class="pill">UI concept</span><h3><button class="stretch" type="button" data-zoom="assets/img/atlas-notes-preview.webp" data-title="Atlas notes" data-caption="A notes workspace where collections, note previews and the writing space stay connected.">Atlas notes</button></h3><p>A notes workspace where collections, note previews and the writing space stay connected.</p><div class="foot"><span>HTML · CSS</span><span class="go" aria-hidden="true">View →</span></div></div>
+      </article>
+      <article class="card reveal" data-cat="concept">
+        <div class="thumb"><img src="assets/img/habit-signal-preview.webp" width="1360" height="1005" alt="" loading="lazy"></div>
+        <div class="body"><span class="pill">UI concept</span><h3><button class="stretch" type="button" data-zoom="assets/img/habit-signal-preview.webp" data-title="Habit signal" data-caption="A weekly habit tracker that shows a pattern of small actions at a glance.">Habit signal</button></h3><p>A weekly habit tracker that shows a pattern of small actions at a glance.</p><div class="foot"><span>HTML · CSS</span><span class="go" aria-hidden="true">View →</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. GitHub (loaded live from the GitHub API) ===== -->
+<section id="github" style="padding-top:0" data-github-user="jhonshepherddelsocorro-spec" data-github-name="Jhon Shepherd Del Socorro">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="label accent">03 — On GitHub</p><h2>Code in<br>the open.</h2></div>
+      <p class="lede">My public repositories, loaded live from the GitHub API every time this page opens.</p>
+    </div>
+    <div class="gh-profile reveal" id="gh-profile" hidden></div>
+    <div class="repo-grid" id="repo-grid" aria-live="polite" aria-busy="true">
+      <div class="repo skeleton" aria-hidden="true"><div class="bar" style="width:55%"></div><div class="bar" style="width:90%"></div><div class="bar" style="width:70%"></div></div>
+      <div class="repo skeleton" aria-hidden="true"><div class="bar" style="width:45%"></div><div class="bar" style="width:85%"></div><div class="bar" style="width:60%"></div></div>
+      <div class="repo skeleton" aria-hidden="true"><div class="bar" style="width:50%"></div><div class="bar" style="width:80%"></div><div class="bar" style="width:65%"></div></div>
+    </div>
+    <div class="gh-foot">
+      <span id="gh-note">Loading repositories…</span>
+      <a class="btn ghost" id="gh-link" href="https://github.com/jhonshepherddelsocorro-spec" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        View my GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. Certificates ===== -->
+<section id="certificates" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="label accent">04 — Certificates</p><h2>Always<br>learning.</h2></div>
+      <div class="filters" role="group" aria-label="Filter certificates" data-filter-group="certs">
+        <button class="filter" type="button" aria-pressed="true" data-filter="all">All</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="ai">AI</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="security">Security &amp; privacy</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="data">Data</button>
+        <button class="filter" type="button" aria-pressed="false" data-filter="software">Software &amp; design</button>
+      </div>
+    </div>
+
+    <div class="cert-grid" id="cert-grid">
+      <article class="cert reveal" data-cat="ai">
+        <button type="button" data-zoom="assets/certificates/ai-fundamentals-ibm.webp" data-title="AI Fundamentals: Foundations for Understanding AI" data-caption="IBM SkillsBuild · Dec 4, 2026" aria-label="Enlarge the AI Fundamentals certificate"><img src="assets/certificates/ai-fundamentals-ibm-thumb.webp" width="640" height="495" alt="" loading="lazy"></button>
+        <div class="body"><span class="pill">AI</span><h3>AI Fundamentals: Foundations for Understanding AI</h3><p class="issuer">IBM SkillsBuild · through Cisco Networking Academy (DICT-ITU DTC Initiative)</p>
+          <div class="cert-foot"><time datetime="2026-12-04">Dec 4, 2026</time><a href="https://www.credly.com/go/Wfy5iUL1" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></div>
+      </article>
+      <article class="cert reveal" data-cat="security">
+        <button type="button" data-zoom="assets/certificates/intro-cybersecurity-cisco.webp" data-title="Introduction to Cybersecurity" data-caption="Cisco Networking Academy · Dec 4, 2026" aria-label="Enlarge the Introduction to Cybersecurity certificate"><img src="assets/certificates/intro-cybersecurity-cisco-thumb.webp" width="640" height="495" alt="" loading="lazy"></button>
+        <div class="body"><span class="pill">Security</span><h3>Introduction to Cybersecurity</h3><p class="issuer">Cisco Networking Academy · DICT-ITU DTC Initiative</p>
+          <div class="cert-foot"><time datetime="2026-12-04">Dec 4, 2026</time></div></div>
+      </article>
+      <article class="cert reveal" data-cat="data">
+        <button type="button" data-zoom="assets/certificates/data-analytics-cisco.webp" data-title="Data Analytics Essentials" data-caption="Cisco Networking Academy · Dec 3, 2026" aria-label="Enlarge the Data Analytics Essentials certificate"><img src="assets/certificates/data-analytics-cisco-thumb.webp" width="640" height="495" alt="" loading="lazy"></button>
+        <div class="body"><span class="pill">Data</span><h3>Data Analytics Essentials</h3><p class="issuer">Cisco Networking Academy · hands-on labs in Excel, SQL and Tableau</p>
+          <div class="cert-foot"><time datetime="2026-12-03">Dec 3, 2026</time></div></div>
+      </article>
+      <article class="cert reveal" data-cat="security">
+        <button type="button" data-zoom="assets/certificates/digital-safety-cisco.webp" data-title="Digital Safety and Security Awareness" data-caption="Cisco Networking Academy &amp; OpenEDG · Dec 2, 2026" aria-label="Enlarge the Digital Safety and Security Awareness certificate"><img src="assets/certificates/digital-safety-cisco-thumb.webp" width="640" height="495" alt="" loading="lazy"></button>
+        <div class="body"><span class="pill">Security</span><h3>Digital Safety and Security Awareness</h3><p class="issuer">Cisco Networking Academy &amp; OpenEDG · DICT-ITU DTC Initiative</p>
+          <div class="cert-foot"><time datetime="2026-12-02">Dec 2, 2026</time></div></div>
+      </article>
+      <article class="cert reveal" data-cat="ai">
+        <button type="button" data-zoom="assets/certificates/intro-modern-ai-cisco.webp" data-title="Introduction to Modern AI" data-caption="Cisco Networking Academy · Dec 1, 2026" aria-label="Enlarge the Introduction to Modern AI certificate"><img src="assets/certificates/intro-modern-ai-cisco-thumb.webp" width="640" height="495" alt="" loading="lazy"></button>
+        <div class="body"><span class="pill">AI</span><h3>Introduction to Modern AI</h3><p class="issuer">Cisco Networking Academy · DICT-ITU DTC Initiative</p>
+          <div class="cert-foot"><time datetime="2026-12-01">Dec 1, 2026</time></div></div>
+      </article>
+      <article class="cert reveal" data-cat="security">
+        <button type="button" data-zoom="assets/certificates/privacy-impact-assessment-dict.webp" data-title="Privacy Impact Assessment" data-caption="20-hour online training · DICT Region X, ICT Academy · Nov 24–26, 2026" aria-label="Enlarge the Privacy Impact Assessment certificate"><img src="assets/certificates/privacy-impact-assessment-dict-thumb.webp" width="640" height="453" alt="" loading="lazy"></button>
+        <div class="body"><span class="pill">Privacy</span><h3>Privacy Impact Assessment</h3><p class="issuer">DICT Region X · ICT Academy · 20-hour online training</p>
+          <div class="cert-foot"><time datetime="2026-11-26">Nov 26, 2026</time></div></div>
+      </article>
+      <article class="cert reveal" data-cat="software">
+        <button type="button" data-zoom="assets/certificates/software-engineering-dict.webp" data-title="Basic Level of Software Engineering" data-caption="DICT · ICT Literacy and Competency Development Bureau · Nov 14, 2023" aria-label="Enlarge the Basic Level of Software Engineering certificate"><img src="assets/certificates/software-engineering-dict-thumb.webp" width="640" height="495" alt="" loading="lazy"></button>
+        <div class="body"><span class="pill">Software</span><h3>Basic Level of Software Engineering</h3><p class="issuer">DICT · ICT Literacy and Competency Development Bureau · 8 training hours</p>
+          <div class="cert-foot"><time datetime="2023-11-14">Nov 14, 2023</time></div></div>
+      </article>
+      <article class="cert reveal" data-cat="software">
+        <button type="button" data-zoom="assets/certificates/canva-graphic-design-dict.webp" data-title="Canva for Graphic Design" data-caption="DICT · ICT Literacy and Competency Development Bureau · Oct 22, 2023" aria-label="Enlarge the Canva for Graphic Design certificate"><img src="assets/certificates/canva-graphic-design-dict-thumb.webp" width="640" height="497" alt="" loading="lazy"></button>
+        <div class="body"><span class="pill">Design</span><h3>Canva for Graphic Design</h3><p class="issuer">DICT · ICT Literacy and Competency Development Bureau · 8 training hours</p>
+          <div class="cert-foot"><time datetime="2023-10-22">Oct 22, 2023</time></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. About ===== -->
+<section id="about" class="about-band">
+  <div class="wrap about">
+    <div class="reveal">
+      <p class="label accent">05 — About me</p>
+      <p class="big">I like knowing <em>how things work</em>, and then making them work better for the people who use them.</p>
+      <div class="about-text">
+        <p>I’m in my fourth year of Information Systems at the University of Northwestern Mindanao, and I graduate in 2027. I learn the most by following tutorials and then rebuilding them to my liking.</p>
+        <p>On Hideout, the hard part wasn’t the design. It was the logic behind it, like stopping double bookings, handling failed payments and keeping track of rented paddles.</p>
+        <p>Right now I’m finishing school and taking short courses online to sharpen my skills. I’m open to internships, freelance work and entry-level roles.</p>
+      </div>
+      <div class="edu">
+        <span class="label">Education</span>
+        <h3>Bachelor of Science in Information Systems</h3>
+        <p>University of Northwestern Mindanao · Expected 2027</p>
+        <ul><li>Dean’s Lister since the 2nd semester of first year</li><li>Capstone: Hideout Pickleball Court booking and management system</li></ul>
+      </div>
+      <div class="toolkit">
+        <div><h4>Languages</h4><div class="chips"><span>PHP</span><span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span><span>HTML</span><span>CSS</span><span>GDScript</span></div></div>
+        <div><h4>Frameworks &amp; data</h4><div class="chips"><span>React</span><span>Tailwind CSS</span><span>MySQL</span><span>SQLite</span></div></div>
+        <div><h4>Tools</h4><div class="chips"><span>Git</span><span>XAMPP</span><span>Godot</span></div></div>
+        <div><h4>Practices</h4><div class="chips"><span>Responsive design</span><span>Role-based access</span><span>Email (SMTP)</span></div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="label" style="margin-bottom:18px">How I work</p>
+      <div class="principles">
+        <div><b>01</b><div><h4>Ask first</h4><p>Before I build anything, I want to understand the problem and talk with the owner or client about how we should go about it.</p></div></div>
+        <div><b>02</b><div><h4>Keep it simple</h4><p>Clear buttons, clear labels, and it has to work on a phone so anyone can use it.</p></div></div>
+        <div><b>03</b><div><h4>Get it working</h4><p>Make sure the system works and does what the client asked for.</p></div></div>
+        <div><b>04</b><div><h4>Polish it before launch</h4><p>Test the tricky stuff before it goes live, like wrong inputs, small screens and two people clicking the same thing at the same time.</p></div></div>
+        <div><b>05</b><div><h4>Be honest</h4><p>No fake reviews or made-up numbers here. What you see on this site, I actually built.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. Contact ===== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <p class="label">06 — Let’s talk</p>
+        <h2>Got a project or an opening?</h2>
+        <p>A website, a business system, or an internship spot on your team. Send me a message and I’ll get back to you.</p>
+        <div class="links">
+          <a href="mailto:delsocorrobusiness@gmail.com">delsocorrobusiness@gmail.com <span>EMAIL</span></a>
+          <a href="https://www.linkedin.com/in/jhon-shepherd-del-socorro-b24046451/" target="_blank" rel="noopener noreferrer">LinkedIn ↗ <span>PROFILE</span></a>
+          <a href="https://github.com/jhonshepherddelsocorro-spec" target="_blank" rel="noopener noreferrer" data-github-link>GitHub ↗ <span>CODE</span></a>
+          <a href="https://web.facebook.com/jhonshepherd.delsocorro/" target="_blank" rel="noopener noreferrer">Facebook ↗ <span>MESSAGE</span></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <h3>Send a message</h3>
+        <div class="alert" id="form-success" role="status" tabindex="-1" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+          <div><b>Message submitted!</b><p id="success-text"></p></div>
+          <button class="alert-close" type="button" aria-label="Dismiss message">×</button>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="cf-name">Your name</label>
+            <input id="cf-name" name="name" autocomplete="name" maxlength="100" required aria-describedby="cf-name-error">
+            <p class="error" id="cf-name-error"></p>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="cf-email-error">
+            <p class="error" id="cf-email-error"></p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="cf-message">Message <span class="counter" id="cf-count" aria-live="polite">0 / 2000</span></label>
+          <textarea id="cf-message" name="message" maxlength="2000" required aria-describedby="cf-message-error"></textarea>
+          <p class="error" id="cf-message-error"></p>
+        </div>
+        <button class="btn accent" type="submit">Send message
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <p class="note">This form is a demo for the Skills Showcase Challenge, so nothing is emailed. For a real reply, write to <a href="mailto:delsocorrobusiness@gmail.com">delsocorrobusiness@gmail.com</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Jhon Shepherd Del Socorro · Built from scratch with HTML, CSS &amp; JavaScript</span>
+    <span><a href="#home">Back to top ↑</a></span>
+  </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
+  <button class="close" type="button" aria-label="Close">×</button>
+  <img alt="">
+  <div class="lb-caption"><b></b><span></span></div>
+</dialog>
+</body>
+</html>
