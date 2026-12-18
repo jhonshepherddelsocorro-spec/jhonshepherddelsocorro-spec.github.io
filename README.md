@@ -2,7 +2,7 @@
 
 **Live site:** <https://jhonshepherddelsocorro-spec.github.io/>
 
-My personal portfolio for the Mata Technologies **Web Development Intern Skills Showcase Challenge**. It's a responsive, single-page site built from scratch with plain HTML, CSS and JavaScript. It has a home section with my photo and bio, my projects, my public GitHub repositories loaded live from the GitHub API, my certificates, an about section and a contact form. It also has a second page, **Idea lab**, a small JavaScript project you can play with.
+My personal portfolio for the Mata Technologies **Web Development Intern Skills Showcase Challenge**. It's a responsive, single-page site built from scratch with plain HTML, CSS and JavaScript. It has a home section with my photo and bio, my projects, my public GitHub repositories loaded live from the GitHub API, my certificates, an about section and a contact form. It also has a second page, **Idea lab**, a small JavaScript project you can play with, I mostly reused assets from my portolio site https://delsocorroportfolio.x10.mx/.
 
 ![The portfolio home section on a desktop, in light mode](screenshots/desktop-light.png)
 
