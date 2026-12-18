@@ -212,7 +212,7 @@
   }
 
   /* ---------------------------------------------------------
-     5. Filters (projects and certificates)
+     5. Filters (certificates; any [data-filter-group] works)
      --------------------------------------------------------- */
   $$('[data-filter-group]').forEach(function (group) {
     var buttons = $$('[data-filter]', group);

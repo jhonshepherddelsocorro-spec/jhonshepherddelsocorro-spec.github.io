@@ -426,6 +426,15 @@ main > section { padding-block: clamp(72px, 10vw, 128px); }
 .wheels span b { display: block; animation: spin 14s linear infinite reverse; }
 .wheels span:nth-child(2) b { animation-direction: normal; }
 @keyframes spin { to { transform: rotate(360deg); } }
+/* A project that is alone in its grid lies on its side across the row instead of
+   filling one column of three. Add a second card and both go back to normal. */
+@media (min-width: 760px) {
+  .grid > .card:only-child { grid-column: 1 / -1; flex-direction: row; }
+  .grid > .card:only-child .thumb { flex: 0 0 44%; aspect-ratio: auto; min-height: 260px; border-bottom: 0; border-right: 1px solid var(--line); }
+  .grid > .card:only-child .body { padding: 36px 40px; gap: 12px; }
+  .grid > .card:only-child h3 { font-size: clamp(24px, 2.6vw, 32px); }
+  .grid > .card:only-child .body p { font-size: 16px; max-width: 46ch; }
+}
 
 /* ---------- GitHub ---------- */
 .gh-profile {

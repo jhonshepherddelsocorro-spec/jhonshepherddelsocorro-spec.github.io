@@ -10,7 +10,7 @@ My personal portfolio for the Mata Technologies **Web Development Intern Skills 
 
 ### Required sections
 - **Home:** my name, profile picture and a short bio, with an intro animation when the page loads.
-- **Projects:** my capstone (Hideout Pickleball Court, a live booking and management system), an Android game, and seven smaller builds. Each one has a title, description, the tech used, and screenshots or a link.
+- **Projects:** my capstone (Hideout Pickleball Court, a live booking and management system), an Android game, and a playable Idea lab. Each one has a title, description, the tech used, and screenshots or a link.
 - **Contact:** a form with name, email and message. Each field is checked as you type (required fields, a valid email, at least 10 characters), errors show next to the field, and a success alert appears on submit. As the challenge asks, nothing is emailed.
 
 ### Must-haves
@@ -28,7 +28,7 @@ My personal portfolio for the Mata Technologies **Web Development Intern Skills 
 - **Idea lab** (`idea-lab.html`): spin three SVG wheels (an audience, a problem and a twist) to generate a project brief. You can lock a wheel, copy the brief or download it.
 - **Hideout screenshot tabs**: switch with a click or with the arrow keys.
 - **Lightbox** for screenshots and certificates, built on the native `<dialog>` element.
-- **Filters** for projects and certificates, each showing how many items it has.
+- **Filters** for the certificates, each showing how many it has.
 - **Accessibility**: a skip link, visible focus rings, ARIA states on the tabs, menu and filters, alt text on images, and color contrast that meets WCAG AA in both themes.
 
 ## Technologies used
